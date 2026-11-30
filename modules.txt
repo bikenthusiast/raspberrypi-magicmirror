@@ -34,5 +34,5 @@ MMM-OpenWeatherMapForecast  https://github.com/MarcLandis/MMM-OpenWeatherMapFore
 MMM-MyGCalendar             https://github.com/bikenthusiast/MMM-MyGCalendar        3aef694  hold    # own fork
 MMM-OnSpotify               https://github.com/Fabrizz/MMM-OnSpotify                1d15588  hold    # node-fetch patch in bootstrap.sh
 MMM-LiveLyrics              https://github.com/Fabrizz/MMM-LiveLyrics               9acf344  hold    # node-fetch patch in bootstrap.sh
-MMM-page-indicator          https://github.com/edward-shen/MMM-page-indicator       bc32579  follow
+MMM-page-indicator          https://github.com/edward-shen/MMM-page-indicator       620f8ba  follow
 MMM-KitchenTimer            https://github.com/bwente/MMM-KitchenTimer              2a70109  follow
